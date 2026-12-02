@@ -1,10 +1,10 @@
 {
-  "generated": "2026-09-13T15:48:44.984Z",
-  "count": 9055,
+  "generated": "2026-12-02T01:42:12.828Z",
+  "count": 9054,
   "scheduledService": 4133,
   "timeZoneSources": {
     "mwgg": 7803,
-    "geo-tz": 1252
+    "geo-tz": 1251
   },
   "fields": [
     "iata",
